@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Cars | LuxAuto</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ========= -->
+<!-- ================= HEADER ========= -->
+<header class="navbar">
+    <nav class="nav-container">
+
+        <!-- Toggle -->
+        <div class="menu-toggle" id="menu-toggle">
+            <span id="menu-icon">☰</span>
+        </div>
+
+        <!-- Left -->
+        <ul class="nav-left">
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="explore.html">Buy</a></li>
+            <li><a href="rent.html">Rent</a></li>
+        </ul>
+
+        <!-- Logo -->
+        <div class="logo">
+            <a href="index.html"> LUX<span>AUTO</span> </a>
+        </div>
+
+        <!-- Right -->
+        <ul class="nav-right">
+            <li><a href="post.html">Sell</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Tesla Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html#hero">Home</a>
+        <a href="#hero">Buy</a>
+        <a href="rent.html">Rent</a>
+        <a href="post.html">Sell</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero-explore" id="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1>Explore Our Collection</h1>
+        <p>Find your perfect luxury ride</p>
+    </div>
+</section>
+
+<!-- Search Bar -->
+<section class="car-search reveal">
+    <input type="text" placeholder="Search by brand, model, or year..." id="carSearch">
+</section>
+
+<!-- Cars Grid -->
+<section class="cars-grid-section reveal">
+
+    <div class="cars-grid">
+
+        <!-- Example Car Card -->
+        <div class="car-card">
+            <div class="car-image">
+                <img src="images/car1.jpg" alt="Mercedes S-Class">
+            </div>
+            <div class="car-info">
+                <h3>Mercedes S-Class</h3>
+                <div class="car-specs">
+                    <span>2023</span>
+                    <span>Automatic</span>
+                    <span>Petrol</span>
+                </div>
+                <div class="car-price">$98,000</div>
+                <a href="#" class="details-btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <div class="car-image">
+                <img src="images/car2.jpg" alt="BMW M4">
+            </div>
+            <div class="car-info">
+                <h3>BMW M4 Competition</h3>
+                <div class="car-specs">
+                    <span>2022</span>
+                    <span>Automatic</span>
+                    <span>Petrol</span>
+                </div>
+                <div class="car-price">$87,000</div>
+                <a href="#" class="details-btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <div class="car-image">
+                <img src="images/car3.jpg" alt="Audi RS7">
+            </div>
+            <div class="car-info">
+                <h3>Audi RS7</h3>
+                <div class="car-specs">
+                    <span>2023</span>
+                    <span>Automatic</span>
+                    <span>Petrol</span>
+                </div>
+                <div class="car-price">$120,000</div>
+                <a href="#" class="details-btn">View Details</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

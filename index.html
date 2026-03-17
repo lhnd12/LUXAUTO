@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cinematic Cars</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ========= -->
+<header class="navbar">
+    <nav class="nav-container">
+
+        <!-- Toggle -->
+        <div class="menu-toggle" id="menu-toggle">
+            <span id="menu-icon">☰</span>
+        </div>
+
+        <!-- Left -->
+        <ul class="nav-left">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="explore.html">Buy</a></li>
+            <li><a href="rent.html">Rent</a></li>
+        </ul>
+
+        <!-- Logo -->
+        <div class="logo">
+            <a href="index.html"> LUX<span>AUTO</span> </a>
+        </div>
+
+        <!-- Right -->
+        <ul class="nav-right">
+            <li><a href="post.html">Sell</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Tesla Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#hero">Home</a>
+        <a href="explore.html">Buy</a>
+        <a href="rent.html">Rent</a>
+        <a href="post.html">Sell</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+</header>
+
+<!-- ================= HERO ========= -->
+<section class="hero" class="featured reveal" id="hero">
+    <video class="hero-video" autoplay muted loop playsinline>
+        <source src="videos/car-cinematic.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>Feel the Power</h1>
+        <p>Experience Luxury On Every Road</p>
+        <a href="explore.html" class="btn">Explore Collection</a>
+    </div>
+</section>
+
+<!-- ================= FEATURED CARS ================= -->
+<section class="featured reveal">
+
+    <div class="section-header">
+        <h2>Featured Collection</h2>
+        <p>Handpicked Luxury Machines</p>
+    </div>
+
+    <div class="cars-grid">
+
+        <!-- Car 1 -->
+        <div class="car-card">
+            <div class="car-image">
+                <img src="images/car1.jpg" alt="Mercedes S-Class">
+            </div>
+            <div class="car-info">
+                <h3>Mercedes S-Class</h3>
+                <div class="car-specs">
+                    <span>2023</span>
+                    <span>Automatic</span>
+                    <span>Petrol</span>
+                </div>
+                <div class="car-price">$98,000</div>
+                <a href="#" class="details-btn">View Details</a>
+            </div>
+        </div>
+
+        <!-- Car 2 -->
+        <div class="car-card">
+            <div class="car-image">
+                <img src="images/car2.jpg" alt="BMW M4">
+            </div>
+            <div class="car-info">
+                <h3>BMW M4 Competition</h3>
+                <div class="car-specs">
+                    <span>2022</span>
+                    <span>Automatic</span>
+                    <span>Petrol</span>
+                </div>
+                <div class="car-price">$87,000</div>
+                <a href="#" class="details-btn">View Details</a>
+            </div>
+        </div>
+
+        <!-- Car 3 -->
+        <div class="car-card">
+            <div class="car-image">
+                <img src="images/car3.jpg" alt="Audi RS7">
+            </div>
+            <div class="car-info">
+                <h3>Audi RS7</h3>
+                <div class="car-specs">
+                    <span>2023</span>
+                    <span>Automatic</span>
+                    <span>Petrol</span>
+                </div>
+                <div class="car-price">$120,000</div>
+                <a href="#" class="details-btn">View Details</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= BUY SELL RENT SECTION ================= -->
+<section class="services reveal" id="services">
+
+    <div class="section-header">
+        <h2>Our Services</h2>
+        <p>Drive Your Journey With Confidence</p>
+    </div>
+
+    <div class="services-grid">
+
+        <!-- BUY -->
+        <div class="service-card">
+            <div class="service-content">
+                <h3>Buy a Car</h3>
+                <p>
+                    Discover a curated collection of premium vehicles.
+                    Performance, luxury, and reliability in one place.
+                </p>
+                <a href="explore.html" class="service-btn">Explore Cars</a>
+            </div>
+        </div>
+
+        <!-- SELL -->
+        <div class="service-card">
+            <div class="service-content">
+                <h3>Sell Your Car</h3>
+                <p>
+                    List your vehicle with ease and connect with serious buyers.
+                    Fast, secure and premium exposure.
+                </p>
+                <a href="post.html" class="service-btn">Post Your Car</a>
+            </div>
+        </div>
+
+        <!-- RENT -->
+        <div class="service-card">
+            <div class="service-content">
+                <h3>Rent a Car</h3>
+                <p>
+                    Experience flexibility and comfort.
+                    Choose from luxury, economy or performance rentals.
+                </p>
+                <a href="rent.html" class="service-btn">View Rentals</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CATEGORY SECTION ================= -->
+<section class="categories reveal">
+
+    <div class="section-header">
+        <h2>Browse By Category</h2>
+        <p>Find The Perfect Drive</p>
+    </div>
+
+    <div class="category-grid">
+
+        <a href="#" class="category-card">
+            <img src="images/suv.jpg" alt="SUV">
+            <div class="category-overlay">
+                <h3>SUV</h3>
+            </div>
+        </a>
+
+        <a href="#" class="category-card">
+            <img src="images/sedan.jpg" alt="Sedan">
+            <div class="category-overlay">
+                <h3>Sedan</h3>
+            </div>
+        </a>
+
+        <a href="#" class="category-card">
+            <img src="images/electric.jpg" alt="Electric">
+            <div class="category-overlay">
+                <h3>Electric</h3>
+            </div>
+        </a>
+
+        <a href="#" class="category-card">
+            <img src="images/luxury.jpg" alt="Luxury">
+            <div class="category-overlay">
+                <h3>Luxury</h3>
+            </div>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+<section class="about reveal" id="about">
+    <div class="about-content">
+        <h2>About Lux<span>Auto</span></h2>
+        <p>
+            LuxAuto is your premium destination for buying, selling, and renting luxury vehicles.  
+            We curate the finest selection of cars for enthusiasts, professionals, and collectors.  
+            Every vehicle is handpicked for quality, performance, and exclusivity.
+        </p>
+        <p>
+            Our mission is to create a cinematic experience for every car lover —  
+            from browsing and renting to selling and owning your dream ride.
+        </p>
+    </div>
+</section>
+
+<!-- ================= PERFORMANCE SECTION ================= -->
+<section class="performance reveal">
+
+    <video class="perf-video" autoplay muted loop playsinline>
+        <source src="videos/performance-bg.mp4" type="video/mp4">
+    </video>
+
+    <div class="performance-overlay"></div>
+
+    <div class="performance-content">
+        <h2>Engineered For Performance</h2>
+
+        <div class="stats-grid">
+
+            <div class="stat-box">
+                <h3 class="counter" data-target="3.2">0</h3>
+                <p>0–100 km/h (sec)</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 class="counter" data-target="330">0</h3>
+                <p>Top Speed (km/h)</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 class="counter" data-target="620">0</h3>
+                <p>Horsepower (HP)</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 class="counter" data-target="800">0</h3>
+                <p>Torque (Nm)</p>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact reveal" id="contact">
+    <div class="contact-content">
+        <h2>Contact Us</h2>
+        <p>Have a question or want to get in touch? Send us a message.</p>
+
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Name">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Your Email">
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Your Message" rows="5"></textarea>
+            </div>
+
+            <button type="submit" class="contact-btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-logo">LUX<span>AUTO</span></div>
+        <p>&copy; 2026 LuxAuto. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Buy Cars</a>
+            <a href="rent.html">Rent a Car</a>
+            <a href="post.html">Sell Your Car</a>
+            <a href="about.html">About</a>
+        </div>
+        <div class="footer-social">
+            <a href="#"><img src="images/facebook.svg" alt="Facebook"></a>
+            <a href="#"><img src="images/instagram.svg" alt="Instagram"></a>
+            <a href="#"><img src="images/twitter.svg" alt="Twitter"></a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
